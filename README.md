@@ -18,11 +18,19 @@
 
 * **Mentor**: Dr. K. Sakthisudhan (Professor / ECE)
 * **Co-Team**:
-  * Devanand N
-  * Akash V
-  * Christina Joyce J
-  * Gokul Midhun M N
-  * J K Dakshata
+  * **Devanand N** - *Project Lead & Embedded Systems Developer*
+    * **Email**: [iamdevanandn0907@gmail.com](mailto:iamdevanandn0907@gmail.com)
+    * **Focus**: Embedded systems design, IFT and SWD waveform control logic, firmware safety loops.
+  * **Akash V** - *Biomedical Research & Hardware Engineer*
+    * **Email**: [akashveeramuthu07@gmail.com](mailto:akashveeramuthu07@gmail.com)
+    * **Focus**: IFT/SWD frequency parameters selection, sensor calibration, and biomedical research validation.
+  * **J K Dakshata** - *Systems Design & Interface Engineer*
+    * **Email**: [dakshata8610@gmail.com](mailto:dakshata8610@gmail.com)
+    * **Focus**: Core hardware routing, user interface layout (OLED menu system), adaptive therapy controls.
+  * **Christina Joyce J** - *Industrial CAD & Ergonomic Designer*
+    * **Focus**: CAD modeling, ergonomic home-care enclosure design, 3D prototyping of flexible joint-fitting therapy pads.
+  * **Gokul Midhun M N** - *Quality Assurance & Biomedical Safety Lead*
+    * **Focus**: Temperature threshold safety testing, hardware-in-the-loop validation, and electrotherapy regulatory auditing.
 * **Institutional Support**:
   * Dr. N. G. PiTECH R&D Cell
   * AICTE IDEA Lab
