@@ -23,6 +23,7 @@
     * **Focus**: Embedded systems design, IFT and SWD waveform control logic, firmware safety loops.
   * **Akash V** - *Biomedical Research & Hardware Engineer*
     * **Email**: [akashveeramuthu07@gmail.com](mailto:akashveeramuthu07@gmail.com)
+    * **Portfolio**: [akashveeramuthu.vercel.app](https://akashveeramuthu.vercel.app)
     * **Focus**: IFT/SWD frequency parameters selection, sensor calibration, and biomedical research validation.
   * **J K Dakshata** - *Systems Design & Interface Engineer*
     * **Email**: [dakshata8610@gmail.com](mailto:dakshata8610@gmail.com)
